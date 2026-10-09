@@ -77,6 +77,22 @@ El proyecto se encuentra en etapa de diseño, documentación y desarrollo progre
 5. Realizar pruebas y corregir errores.
 6. Documentar los cambios mediante commits en GitHub.
 
+## 12. Registro de cambios y avances del proyecto
+
+### Cambio 1. Organización de tareas
+Se organizaron las actividades del proyecto mediante GitHub Projects, distribuyendo las tareas según su estado de avance.
+
+### Cambio 2. Seguimiento de incidencias
+Se utilizaron GitHub Issues para registrar actividades, identificar trabajos pendientes y facilitar su seguimiento.
+
+### Cambio 3. Documentación de la arquitectura
+Se elaboró un diagrama de arquitectura por capas mediante Visual Paradigm Online, identificando los componentes principales del sistema.
+
+### Cambio 4. Modelado del sistema
+Se documentaron diagramas UML de casos de uso, actividades, secuencia y clases para representar los procesos y la estructura propuesta.
+
+### Cambio 5. Planificación de pruebas y validaciones
+Se identificaron actividades relacionadas con las pruebas del registro de órdenes de servicio y la validación de los datos, para dar seguimiento a los aspectos pendientes del sistema.
 ## 11. Control de versiones
 
 Las modificaciones del proyecto se registrarán mediante commits con mensajes descriptivos, permitiendo identificar los cambios realizados y mantener un historial de las actualizaciones.
