@@ -1,0 +1,29 @@
+
+name: Integracion Continua - Sistema de Vehiculos
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  compilar-y-probar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obtener codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar compilador C++
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++
+
+      - name: Compilar programa C++17
+        run: |
+          g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o programa
+
+      - name: Ejecutar pruebas de regresion
+        run: ./programa
