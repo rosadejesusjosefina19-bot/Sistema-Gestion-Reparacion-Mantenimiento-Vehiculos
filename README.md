@@ -98,3 +98,5 @@ Se identificaron actividades relacionadas con las pruebas del registro de órden
 Las modificaciones del proyecto se registrarán mediante commits con mensajes descriptivos, permitiendo identificar los cambios realizados y mantener un historial de las actualizaciones.
 
 Repositorio: https://github.com/rosadejesusjosefina19-bot/Sistema-Gestion-Reparacion-Mantenimiento-Vehiculos
+
+Los cambios de documentación se gestionan mediante commits descriptivos y revisión antes de su integración.
