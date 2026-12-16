@@ -100,3 +100,4 @@ Las modificaciones del proyecto se registrarán mediante commits con mensajes de
 Repositorio: https://github.com/rosadejesusjosefina19-bot/Sistema-Gestion-Reparacion-Mantenimiento-Vehiculos
 
 Los cambios de documentación se gestionan mediante commits descriptivos y revisión antes de su integración.
+feature/gestion-configuracion
